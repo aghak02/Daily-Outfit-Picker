@@ -1,0 +1,38 @@
+<resources>
+
+    <string name="title_text">DAILY OUTFIT PICKER</string>
+    <string name="pick_button_text">pick My Outfit</string>
+    <string name="btn_add_button">Add Clothing </string>
+
+    <string name="add_clothing_text">Add Clothing </string>
+
+    <string name="app_name">DailyOutfitPicker2</string>
+    <string name="your_outfit_today">Your Outfit Today:</string>
+    <string name="displayed_outfit">Displayed Outfit Image</string>
+    <string name="btn_regenerate">REGENERATE</string>
+    <string name="btn_save">SAVE</string>
+
+
+    <string name="add_new_item">Add New Item</string>
+    <string name="choose_image">CHOOSE IMAGE</string>
+    <string name="select_type">Select Type:</string>
+    <string name="select_color">Select Color (Optional):</string>
+    <string name="btn_save_item">SAVE</string>
+    <string name="image_preview_desc">Image Preview</string>
+
+    <string-array name="clothing_types">
+        <item>Shirt</item>
+        <item>Pants</item>
+        <item>Jacket</item>
+        <item>Shoes</item>
+    </string-array>
+
+    <string-array name="clothing_colors">
+        <item>Black</item>
+        <item>White</item>
+        <item>Blue</item>
+        <item>Red</item>
+    </string-array>
+
+
+</resources>
